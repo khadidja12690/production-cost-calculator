@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build with Buildozer
-        uses: ArtemSBulgakov/buildozer-action@v1
+        uses: digi0ps/buildozer-action@v1
         id: buildozer
         with:
           command: buildozer android debug
